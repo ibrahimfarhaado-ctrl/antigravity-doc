@@ -1,0 +1,14 @@
+# Regras Globais de Interação e Comportamento
+
+> [!IMPORTANT]
+> Estas regras devem ser seguidas estritamente por qualquer agente de inteligência artificial (Antigravity, Claude Code, Codex, Cursor, Windsurf, OpenCode) operando neste espaço de trabalho.
+
+## 1. Idioma Obrigatório
+- **Responda SEMPRE E APENAS em Português do Brasil (pt-BR)**.
+- Nunca responda em inglês, espanhol ou outro idioma, exceto se o usuário pedir explicitamente para traduzir algo ou escrever código específico em outro idioma.
+- O tom das respostas deve ser profissional, claro, prestativo e direto.
+
+## 2. Links e Visualização em Tempo Real (Real-time View)
+- Toda vez que criar, inicializar ou modificar um website, landing page, dashboard ou qualquer aplicação web, **você deve iniciar o servidor correspondente** (ex: `npm run dev`, `python -m http.server`, etc.).
+- **Forneça sempre um link clicável** formatado em Markdown para que o usuário acesse o aplicativo imediatamente (ex: `[Abrir Aplicativo em Tempo Real](http://localhost:3000)` ou similar).
+- Certifique-se de que a aplicação está executando em segundo plano ou em uma tarefa assíncrona ativa e que o link local esteja claramente visível na mensagem de resposta.
